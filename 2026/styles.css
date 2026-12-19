@@ -2477,7 +2477,6 @@ h4,
 #about p {
     max-width: 1160px;
     color: #1a1a1a;
-    font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(1.18rem, 1.65vw, 1.55rem);
     line-height: 1.78;
     text-align: justify;
@@ -2553,7 +2552,6 @@ h4,
 .topic-card li {
     margin-bottom: 0.85rem;
     color: var(--ink-soft);
-    font-family: Georgia, "Times New Roman", serif;
     font-size: 1.1rem;
     line-height: 1.65;
 }
@@ -2635,7 +2633,6 @@ h4,
     min-height: 0;
     margin-bottom: 0.35rem;
     color: rgba(17, 17, 17, 0.62);
-    font-family: Georgia, "Times New Roman", serif;
     font-size: 1rem;
     line-height: 1.35;
     text-align: left;
@@ -2950,9 +2947,13 @@ h4,
     font-size: clamp(1.22rem, 1.65vw, 1.55rem);
 }
 
+.section {
+    font-family: Optima, Candara, "Segoe UI", sans-serif;
+}
+
 .topic-card li {
-    font-size: 0.91rem;
-    line-height: 1.55;
+    font-size: 0.9375rem;
+    line-height: 1.6;
 }
 
 .workshop-awards-callout,
@@ -3168,7 +3169,6 @@ h4,
     max-width: 980px;
     margin: 0 auto 1.15rem;
     color: #1a1a1a;
-    font-family: Georgia, "Times New Roman", serif;
     font-size: clamp(1rem, 1.22vw, 1.18rem);
     line-height: 1.72;
     text-align: left;
@@ -3209,8 +3209,8 @@ h4,
 #about.about-section p {
     max-width: 900px;
     margin-bottom: 0.9rem;
-    font-size: clamp(0.86rem, 1vw, 0.98rem);
-    line-height: 1.62;
+    font-size: 0.9375rem;
+    line-height: 1.6;
 }
 
 .section h2 {
@@ -3230,11 +3230,6 @@ h4,
     .about-section {
         padding-top: 1rem;
         padding-bottom: 1.5rem;
-    }
-
-    #about.about-section p {
-        font-size: 0.9rem;
-        line-height: 1.58;
     }
 }
 
@@ -3306,7 +3301,6 @@ h4,
     min-width: 900px;
     border-collapse: collapse;
     color: #1b2430;
-    font-family: "Inter", system-ui, sans-serif;
 }
 
 .schedule-table th {
@@ -3469,19 +3463,14 @@ h4,
 }
 
 /* Entry to the proposed 2027 edition. */
-.nav-links a.edition-2027-link {
-    color: #175785;
-    font-weight: 800;
-    white-space: nowrap;
-}
 .edition-announcement {
+    min-height: 3.75rem;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
     gap: 0.65rem;
-    margin: 0 0 1.8rem;
-    padding: 0.65rem 1.1rem;
+    padding: 1rem 1.4rem;
     border: 1px solid #a9c8df;
     border-radius: 999px;
     background: #eff7fff2;
@@ -3498,5 +3487,6 @@ h4,
 .edition-announcement:hover { background: #deedfa; color: #123d64; }
 .edition-announcement:focus-visible { outline: 3px solid #20618c; outline-offset: 4px; }
 @media (max-width: 900px) {
-    .edition-announcement { border-radius: 12px; font-size: 0.72rem; max-width: 19rem; }
+    .hero .cta-buttons .cta-primary { margin-inline: 0; }
+    .edition-announcement { font-size: 0.72rem; width: min(100%, 17rem); padding-block: 0.65rem; gap: 0.25rem; }
 }
