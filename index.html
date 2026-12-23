@@ -5,16 +5,16 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description"
-    content="VGBE 2027: Video Generation and World Models: Benchmarks and Evaluation. A proposed CVPR 2027 workshop on video generation, world models, benchmarks, and evaluation.">
+    content="VGBE 2027: Video Generation and World Models: Benchmarks and Evaluation. A CVPR 2027 workshop on video generation, world models, benchmarks, and evaluation.">
   <meta name="theme-color" content="#060c20">
-  <title>VGBE 2027 | Video Generation and World Models | Workshop Proposal</title>
+  <title>VGBE 2027 | Video Generation and World Models | CVPR Workshop</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Inter:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;1,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&family=Inter:wght@400;600;700&family=Lora:ital,wght@0,400;0,500;0,700;1,400&display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=10">
-  <script src="script.js?v=3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=14">
+  <script src="script.js?v=4" defer></script>
 </head>
 
 <body>
@@ -25,13 +25,9 @@
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu <span
           aria-hidden="true">☰</span></button>
       <div class="nav-links" id="nav-links">
-        <a href="#about">Overview</a>
-        <a href="#topics">Topics</a>
+        <a href="#speakers">Speaker</a>
+        <a href="#participate">Submission</a>
         <a href="#schedule">Schedule</a>
-        <a href="#speakers">Speakers</a>
-        <a href="#dates">Dates</a>
-        <a href="#participate">Submissions</a>
-        <a href="#contact">Contact</a>
         <a href="#organizers">Organizers</a>
         <a class="past-edition" href="2026/index.html">VGBE 2026</a>
       </div>
@@ -40,17 +36,14 @@
   <main>
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero-content">
-        <p class="eyebrow hero-eyebrow">2<sup>nd</sup> Workshop <span aria-hidden="true">/</span> Proposed for CVPR 2027
+        <p class="eyebrow hero-eyebrow">2<sup>nd</sup> Workshop <span aria-hidden="true">/</span> CVPR 2027
           <span aria-hidden="true">/</span> June 20–25, 2027
         </p>
         <h1 id="hero-title"><span class="hero-title-main">Video Generation and World Models:</span><span
             class="hero-title-subtitle">Benchmarks and Evaluation</span></h1>
         <p class="hero-description">From video synthesis to interactive world simulation.<br class="desktop-break">
           Advancing reliable, reproducible, and human-aligned evaluation.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#about">Explore</a>
-          <a class="button button-outline" href="2026/index.html">VGBE 2026</a>
-        </div>
+        <a class="button hero-cta" href="#participate">Call for Contributions</a>
       </div>
       <!-- <div class="hero-bottom"><span>VGBE / 2027</span><span>Measuring progress. Building trust.</span></div> -->
       <!-- <div class="hero-bottom"><span></span><span></span></div> -->
@@ -195,6 +188,7 @@
         </ul>
       </div>
     </section>
+    <!--
     <section class="section" id="challenge" aria-labelledby="challenge-title">
       <div class="container">
         <div class="section-heading">
@@ -205,6 +199,7 @@
         </div>
       </div>
     </section>
+    -->
     <section class="section dates-section" id="dates" aria-labelledby="dates-title">
       <div class="container">
         <div class="section-heading">
@@ -215,16 +210,16 @@
         </div>
         <dl class="dates-list">
           <div>
-            <dt>Call for papers</dt>
-            <dd>To Be Announced (TBA)</dd>
+            <dt>Submission portal opens</dt>
+            <dd><time datetime="2027-01-15">January 15, 2027</time></dd>
           </div>
           <div>
             <dt>Paper submission deadline</dt>
-            <dd>To Be Announced (TBA)</dd>
+            <dd><time datetime="2027-02-28">February 28, 2027</time></dd>
           </div>
           <div>
-            <dt>Author notification</dt>
-            <dd>To Be Announced (TBA)</dd>
+            <dt>Notification to authors</dt>
+            <dd><time datetime="2027-03-21">March 21, 2027</time></dd>
           </div>
           <div>
             <dt>Camera-ready deadline (accepted archival papers)</dt>
@@ -249,6 +244,7 @@
           <p>We invite contributions on the evaluation and benchmarking of video generation and world models,
             including new metrics, reproducible benchmarks, human-aligned assessment, and application-driven studies.
             We welcome both preliminary findings and original research in the following formats.</p>
+          <p class="contribution-awards"><span aria-hidden="true">🏆</span> We plan to offer a <strong>Best Paper Award</strong>, a <strong>Best Paper Runner-Up Award</strong>, and several oral presentation slots.</p>
         </div>
         <div class="paper-formats">
           <article class="paper-format"><span class="eyebrow">Short papers</span>
@@ -265,16 +261,103 @@
         <p class="submission-guidelines">Papers should use the
           <a href="https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines" target="_blank"
             rel="noopener noreferrer">official CVPR 2027 format and author guidelines</a>
-          and be anonymized for double-blind review. Deadlines and publication details will be announced here.</p>
+          and be anonymized for double-blind review. See <a href="#dates">Important Dates</a> for the submission timeline.
+          Publication details will be announced here.</p>
         <div class="submission-actions">
           <button class="button button-outline" type="button" disabled aria-describedby="submission-status">OpenReview · TBD</button>
           <a class="button button-outline" href="https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines"
             target="_blank" rel="noopener noreferrer">CVPR 2027 Author Guidelines</a>
         </div>
-        <p class="section-note" id="submission-status">Submissions are not yet open. The workshop's OpenReview submission link is TBD.</p>
-        <p class="contribution-awards"><span aria-hidden="true">🏆</span> We plan to give one
-          <strong>Best Paper Award</strong> and one <strong>Best Paper Runner-Up Award</strong>, along with several
-          oral presentation slots.</p>
+        <p class="section-note" id="submission-status">The workshop's OpenReview submission link will be posted here.</p>
+      </div>
+    </section>
+    <section class="section people-section" id="organizers" aria-labelledby="organizers-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="organizers-title">Organizers</h2>
+        </div>
+        <ul class="people-grid organizers-grid">
+          <li class="person-card">
+            <a class="person-homepage" href="https://mingyang.me/" target="_blank"
+              rel="noopener noreferrer" aria-label="Mingyang Wu (opens in a new tab)">
+              <img class="person-portrait" src="assets/mingyang.png" alt="" loading="lazy" width="320" height="320">
+              <h3>Mingyang Wu</h3>
+            </a>
+            <p>Texas A&amp;M University<br>PhD student</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://reed-yang.github.io/" target="_blank"
+              rel="noopener noreferrer" aria-label="Siyuan Yang (opens in a new tab)">
+              <img class="person-portrait" src="assets/siyuan.png" alt="" loading="lazy" width="320" height="320">
+              <h3>Siyuan Yang</h3>
+            </a>
+            <p>Texas A&amp;M University<br>PhD student</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://www.xiangbogao.com/" target="_blank"
+              rel="noopener noreferrer" aria-label="Xiangbo Gao (opens in a new tab)">
+              <img class="person-portrait" src="assets/xiangbo-scholar.jpg" alt="" loading="lazy" width="320" height="320">
+              <h3>Xiangbo Gao</h3>
+            </a>
+            <p>Texas A&amp;M University<br>PhD student</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://jiongze-yu.github.io/" target="_blank"
+              rel="noopener noreferrer" aria-label="Jiongze Yu (opens in a new tab)">
+              <img class="person-portrait" src="assets/jiongze.jpg" alt="" loading="lazy" width="320" height="320">
+              <h3>Jiongze Yu</h3>
+            </a>
+            <p>Texas A&amp;M University<br>PhD student</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://fischer19.github.io/" target="_blank"
+              rel="noopener noreferrer" aria-label="Jinyu Zhao (opens in a new tab)">
+              <img class="person-portrait" src="assets/jinyu.png" alt="" loading="lazy" width="320" height="320">
+              <h3>Jinyu Zhao</h3>
+            </a>
+            <p>eBay Inc.<br>Applied Researcher</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://www.linkedin.com/in/ashirbad-mishra/" target="_blank"
+              rel="noopener noreferrer" aria-label="Ashirbad Mishra (opens in a new tab)">
+              <img class="person-portrait" src="assets/Ashirbad.png" alt="" loading="lazy" width="320" height="320">
+              <h3>Ashirbad Mishra</h3>
+            </a>
+            <p>eBay Inc.<br>Applied Researcher</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://clic2027.compression.cc/organizers/" target="_blank"
+              rel="noopener noreferrer" aria-label="Ramzi Khsib (opens in a new tab)">
+              <img class="person-portrait" src="assets/ramzi.jpg" alt="" loading="lazy" width="320" height="320">
+              <h3>Ramzi Khsib</h3>
+            </a>
+            <p>Amazon Prime Video<br>Principal Researcher</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://deeptigp.github.io/" target="_blank"
+              rel="noopener noreferrer" aria-label="Deepti Ghadiyaram (opens in a new tab)">
+              <img class="person-portrait" src="assets/deepti.png" alt="" loading="lazy" width="320" height="320">
+              <h3>Deepti Ghadiyaram</h3>
+            </a>
+            <p>Boston University<br>Assistant Professor</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://engineering.jhu.edu/faculty/vishal-patel/" target="_blank"
+              rel="noopener noreferrer" aria-label="Vishal M. Patel (opens in a new tab)">
+              <img class="person-portrait" src="assets/vishal.jpg" alt="" loading="lazy" width="320" height="320">
+              <h3>Vishal M. Patel</h3>
+            </a>
+            <p>Johns Hopkins University<br>Professor</p>
+          </li>
+          <li class="person-card">
+            <a class="person-homepage" href="https://vztu.github.io/" target="_blank"
+              rel="noopener noreferrer" aria-label="Zhengzhong Tu (opens in a new tab)">
+              <img class="person-portrait" src="assets/zhengzhong.png" alt="" loading="lazy" width="320" height="320">
+              <h3>Zhengzhong Tu</h3>
+            </a>
+            <p>Texas A&amp;M University<br>Assistant Professor</p>
+          </li>
+        </ul>
       </div>
     </section>
     <section class="section past-workshops" id="past-workshops" aria-labelledby="past-title">
@@ -291,26 +374,16 @@
       <div class="container contact-inner">
         <div>
           <p class="eyebrow">Stay connected</p>
-          <h2>Questions about the proposal?</h2>
+          <h2>Questions about the workshop?</h2>
           <p>Reach out to the VGBE team.</p>
         </div><a class="contact-link" href="mailto:vgbe.cvpr@gmail.com">vgbe.cvpr@gmail.com</a>
-      </div>
-    </section>
-    <section class="section" id="organizers" aria-labelledby="organizers-title">
-      <div class="container">
-        <div class="section-heading">
-          <h2 id="organizers-title">Organizers</h2>
-        </div>
-        <div class="pending-panel">
-          <p>To Be Announced (TBA)</p>
-        </div>
       </div>
     </section>
   </main>
   <footer>
     <div class="container footer-inner">
       <p>© 2027 VGBE · Workshop</p><a href="2026/index.html">VGBE 2026</a>
-      <p>Proposed workshop</p>
+      <p>CVPR 2027 Workshop</p>
     </div>
   </footer>
 </body>

@@ -18,6 +18,6 @@ document.addEventListener('keydown', event => {
     menuButton.focus();
   }
 });
-window.matchMedia('(min-width: 1241px)').addEventListener('change', event => {
+window.matchMedia('(width > 900px)').addEventListener('change', event => {
   if (event.matches) closeMenu();
 });
