@@ -39,4 +39,4 @@ Before replacing the root homepage for a new year, archive the current `index.ht
 
 The 2026 archive remains self-contained. Legacy images and poster/flyer resources are also retained at their original root paths for compatibility.
 
-The Schedule section describes a provisional full-day format; session times and talk assignments remain unpublished. All eight speaker cards now include supplied portrait images, including `assets/jun.jpg` and `assets/yi.jpeg`.
+The Schedule section describes the half-day format. Session times and talk assignments will be announced once finalized. All eight speaker cards include supplied portrait images, including `assets/jun.jpg` and `assets/yi.jpeg`.
